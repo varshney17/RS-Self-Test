@@ -1,3 +1,5 @@
 PyMuPDF
 pytesseract
 Pillow
+cv2
+pandas
