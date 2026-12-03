@@ -1,0 +1,128 @@
+# truth.txt - DRAFT OCR benchmark ground truth
+# Source: superbill.pdf (Bluegrass Orthopaedics, 1 page), printed codes only
+# Author: Lakshya | Date: 2026-11-30 | Status: DRAFT, pending human validation
+# Lines starting with # are comments; strip before scoring.
+# Order: form order, left-to-right / top-to-bottom. Duplicates kept (one line per printed occurrence).
+# Excluded: handwriting, black-redacted rows, patient data.
+
+# ---- E/M and misc visit codes ----
+99201
+99202
+99203
+99204
+99205
+99367
+99211
+99213
+99214
+99215
+99024
+99456
+99025
+99241
+99242
+99243
+99244
+99245
+# ---- Injections / procedures / drugs ----
+20550
+20600
+20605
+20610
+J7324
+J1030
+J0702
+20526
+J7327
+20610
+J1100
+J3301
+64450
+64455
+# ---- Fracture care ----
+23600
+25600
+26600
+27530
+28470
+28510
+27786
+29580
+# ---- Casts ----
+29075
+29065
+29065
+29365
+29405
+29425
+29345
+A4590
+29730
+# ---- Splints / supplies ----
+29505
+29515
+29125
+29105
+29125-22
+29125
+29075
+L3927
+A4570
+29280
+# ---- Other ----
+99406
+L3020
+11750
+97762
+# ---- X-ray ----
+73600
+73610
+72040
+73000
+73080
+73070
+73552
+73140
+73620
+73630
+73090
+73120
+73130
+73650
+73521
+73060
+73560
+73562
+73564
+77073
+72100
+72110
+72190
+72170
+73501
+73502
+71100
+72200
+72220
+73010
+72082
+73020
+73030
+71130
+71120
+77071
+73590
+72070
+72080
+73660
+73100
+73110
+
+# ================= NEEDS VALIDATION (NOT part of scored truth) =================
+# Printed but not reliably legible; do not use as ground truth until checked on the original.
+# 99212   - EXPANDED row of 99211-99215 set; digits covered by handwritten strike-through
+# 20552   - "Trigger point inj" row; overlapped by "AREA INJECTED" text
+# A6449   - ACE WRAP; last digit could be A6448
+# 71046   - CHEST 2 VIEWS; digits degraded (71046 vs 71048)
+# 73050   - AC JOINTS BILATERAL; digits degraded
+# (no code) - CERVICAL COMPLETE; code cell unreadable/blank
